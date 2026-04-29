@@ -1,0 +1,25 @@
+{
+  "company_name": "BlueWave Logistics",
+  "arr": 72000,
+  "health_score": 86,
+  "usage_trend": "increasing",
+  "business_wins": [
+    "Expanded platform usage across operations team",
+    "Reduced manual reporting time by 30%",
+    "Increased executive visibility into customer workflows"
+  ],
+  "risks": [
+    "Advanced analytics adoption remains low",
+    "No executive sponsor meeting in last 60 days"
+  ],
+  "expansion_opportunities": [
+    "Additional seats for regional operations team",
+    "Advanced analytics training package",
+    "Workflow automation module"
+  ],
+  "next_quarter_priorities": [
+    "Increase advanced analytics adoption",
+    "Schedule executive sponsor review",
+    "Build expansion proposal for regional team"
+  ]
+}
